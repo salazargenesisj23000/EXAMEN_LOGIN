@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar sesión</title>
+
+  <!-- Bootstrap -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  >
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="card-box">
+    <h3>Iniciar sesión</h3>
+
+    <form autocomplete="off">
+
+      <!-- Correo -->
+      <div class="mb-3">
+        <label class="form-label" for="email">Correo electrónico</label>
+        <div class="input-group">
+          <span class="input-group-text">
+            <i class="fa-solid fa-envelope"></i>
+          </span>
+          <input
+            id="email"
+            type="email"
+            class="form-control"
+            placeholder="tuemail@ejemplo.com"
+            required
+          >
+        </div>
+      </div>
+
+      <!-- Contraseña -->
+      <div class="mb-3">
+        <label class="form-label" for="password">Contraseña</label>
+        <div class="input-group">
+          <span class="input-group-text">
+            <i class="fa-solid fa-lock"></i>
+          </span>
+          <input
+            id="password"
+            type="password"
+            class="form-control"
+            placeholder="••••••••"
+            required
+          >
+        </div>
+      </div>
+
+      <button type="submit" class="btn-main">Entrar</button>
+
+    </form>
+
+    <p class="text-center mt-3" style="font-size: 14px;">
+      ¿No tienes cuenta?
+      <a href="register.html">Regístrate</a>
+    </p>
+
+  </main>
+
+</body>
+</html>
+
